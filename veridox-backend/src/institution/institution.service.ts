@@ -118,7 +118,7 @@ const encryptedPrivateKey = iv.toString('hex') + ':' + encrypted;
       institution.loginTokenExpires = new Date(Date.now() + 15 * 60 * 1000); // 15 min expiry
       await institution.save();
       // Send login link
-      const baseUrl = process.env.BASE_URL || 'http://localhost:3000';
+      const baseUrl = process.env.BASE_FE_URL || 'http://localhost:3000';
       const loginLink = `${baseUrl}/institutions/login-with-token?token=${loginToken}`;
       await this.notificationService.sendInstitutionLoginLink(
         institution.officialEmail,
