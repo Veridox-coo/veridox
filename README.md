@@ -6,11 +6,6 @@
 ## Certificate Authenticity platform
  VeriDox is a blockchain-powered credential management and verification platform.
 
- ## Live Demo
-
-
-
-
  ## Pitch Deck
 
 https://www.canva.com/design/DAG1eYToWWs/8TiwTXLwYIwdnFatND53xg/view?utm_content=DAG1eYToWWs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hae9c082653
@@ -18,9 +13,8 @@ https://www.canva.com/design/DAG1eYToWWs/8TiwTXLwYIwdnFatND53xg/view?utm_content
 
  ## Demo Video 
  
+ https://youtu.be/TSzsep1F7hU
  
- 
-
 
 
 
