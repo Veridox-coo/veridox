@@ -10,8 +10,7 @@ env/
 venv/
 
 # Others
-.env
 .DS_Store
 *.log
 .idea/
-.vscode/
+config.bat
