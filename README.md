@@ -6,23 +6,28 @@
 ## Certificate Authenticity platform
  VeriDox is a blockchain-powered credential management and verification platform.
 
- **Live Demo**
+ ## Live Demo
 
 
 
- **Pitch Deck**
+
+ ## Pitch Deck
 
 
 
- **Demo Video**Since "Veridox" is a hypothetical project you are creating, I will provide an overview based on the information you mentioned: a blockchain-powered credential management and verification platform.
 
-Overview of Veridox
-Veridox is a conceptual blockchain-powered platform designed for secure, immutable credential management and verification. Its primary goal is to eliminate document fraud, streamline verification processes, and build trust between issuing institutions and receiving parties.
+ ## Demo Video 
+ 
+ 
+ 
+
+
 
 
 ## 🚀 Overview
 
-**Veridox**is a 
+**Veridox** is a conceptual blockchain-powered platform designed for secure, immutable credential management and verification. Its primary goal is to eliminate document fraud, streamline verification processes, and build trust between issuing institutions and receiving parties.
+
 
 
 It allows institutions to issue verifiable digital certificates and transcripts securely, ensuring authenticity, immutability, and trust during transmission and verification.
