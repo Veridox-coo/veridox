@@ -13,7 +13,7 @@
 
  ## Pitch Deck
 
-
+https://www.canva.com/design/DAG1eYToWWs/8TiwTXLwYIwdnFatND53xg/view?utm_content=DAG1eYToWWs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hae9c082653
 
 
  ## Demo Video 
@@ -68,7 +68,11 @@ data validation, ensuring every piece of information transmitted is:
     JWT Handles** 
 
 ## 💡 Features
-- Encrypted data storage and controlled access.
+-  Institution Onboarding — verified institutions receive a decentralized ID and blockchain wallet.
+-  Bulk Certificate Upload — one-click issuance of thousands of certificates securely.
+-  Automatic Wallet Creation — each student receives their own verifiable wallet.
+-  Instant Verification — upload, scan, or search a certificate ID to verify authenticity online.
+
 
 
 
