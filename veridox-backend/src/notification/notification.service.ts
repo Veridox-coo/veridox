@@ -42,13 +42,7 @@ export class NotificationService {
   }
 
   async sendInstitutionLoginLink(email: string, institutionName: string, loginLink: string) {
-    const transporter = nodemailer.createTransport({
-      service: 'gmail',
-      auth: {
-        user: process.env.GMAIL_USER,
-        pass: process.env.GMAIL_PASS,
-      },
-    });
+  
     const mailOptions = {
       from: process.env.GMAIL_USER,
       to: email,
@@ -60,7 +54,7 @@ export class NotificationService {
         <p>Best regards,<br/>Veridox Team</p>`
     };
     try {
-      await transporter.sendMail(mailOptions);
+      await this.transporter.sendMail(mailOptions);
       return true;
     } catch (error) {
       console.error('Error sending login link:', error);
